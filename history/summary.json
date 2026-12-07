@@ -4,11 +4,11 @@
     "url": "$AUTH_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "authelia",
-    "status": "up",
+    "status": "down",
     "uptime": "99.47%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.28%",
-    "uptimeMonth": "94.54%",
+    "uptimeDay": "99.40%",
+    "uptimeWeek": "95.19%",
+    "uptimeMonth": "94.52%",
     "uptimeYear": "98.84%",
     "time": 1027,
     "timeDay": 980,
@@ -62,7 +62,8 @@
       "2026-11-22": 309,
       "2026-11-28": 260,
       "2026-11-27": 65,
-      "2026-12-05": 476
+      "2026-12-05": 476,
+      "2026-12-07": 9
     }
   },
   {
@@ -110,13 +111,13 @@
     "url": "$JELLYSEERR_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jellyseerr",
-    "status": "up",
+    "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "92.31%",
-    "uptimeMonth": "95.11%",
+    "uptimeDay": "99.73%",
+    "uptimeWeek": "92.28%",
+    "uptimeMonth": "95.10%",
     "uptimeYear": "99.07%",
-    "time": 3531,
+    "time": 3532,
     "timeDay": 4677,
     "timeWeek": 3939,
     "timeMonth": 4873,
@@ -155,7 +156,8 @@
       "2026-11-10": 439,
       "2026-11-22": 306,
       "2026-12-06": 149,
-      "2026-12-05": 626
+      "2026-12-05": 626,
+      "2026-12-07": 4
     }
   },
   {
@@ -250,7 +252,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "paperless",
     "status": "up",
-    "uptime": "88.04%",
+    "uptime": "88.05%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "95.81%",
