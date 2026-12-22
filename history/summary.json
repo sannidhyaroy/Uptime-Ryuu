@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "authelia",
     "status": "down",
-    "uptime": "99.37%",
-    "uptimeDay": "89.94%",
-    "uptimeWeek": "98.56%",
-    "uptimeMonth": "94.37%",
-    "uptimeYear": "98.58%",
+    "uptime": "99.36%",
+    "uptimeDay": "81.06%",
+    "uptimeWeek": "97.29%",
+    "uptimeMonth": "94.08%",
+    "uptimeYear": "98.56%",
     "time": 1055,
     "timeDay": 0,
     "timeWeek": 2777,
@@ -66,7 +66,7 @@
       "2026-12-08": 474,
       "2026-12-07": 70,
       "2026-12-11": 665,
-      "2026-12-22": 145
+      "2026-12-22": 273
     }
   },
   {
@@ -75,7 +75,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "immich",
     "status": "up",
-    "uptime": "96.87%",
+    "uptime": "96.88%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -109,11 +109,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jellyseerr",
     "status": "down",
-    "uptime": "99.47%",
-    "uptimeDay": "99.59%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "94.78%",
-    "uptimeYear": "98.84%",
+    "uptime": "99.45%",
+    "uptimeDay": "90.71%",
+    "uptimeWeek": "98.67%",
+    "uptimeMonth": "94.49%",
+    "uptimeYear": "98.81%",
     "time": 3597,
     "timeDay": 0,
     "timeWeek": 5278,
@@ -157,7 +157,7 @@
       "2026-12-08": 474,
       "2026-12-07": 65,
       "2026-12-11": 661,
-      "2026-12-22": 6
+      "2026-12-22": 134
     }
   },
   {
@@ -300,11 +300,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "vaultwarden",
     "status": "down",
-    "uptime": "99.63%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "97.55%",
-    "uptimeYear": "99.19%",
+    "uptime": "99.62%",
+    "uptimeDay": "91.04%",
+    "uptimeWeek": "98.72%",
+    "uptimeMonth": "97.25%",
+    "uptimeYear": "99.16%",
     "time": 1113,
     "timeDay": 0,
     "timeWeek": 1419,
@@ -338,7 +338,7 @@
       "2026-11-22": 304,
       "2026-12-06": 149,
       "2026-12-05": 621,
-      "2026-12-22": 1
+      "2026-12-22": 129
     }
   },
   {
