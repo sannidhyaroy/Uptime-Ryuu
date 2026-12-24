@@ -4,16 +4,16 @@
     "url": "$AUTH_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "authelia",
-    "status": "down",
-    "uptime": "99.34%",
-    "uptimeDay": "91.18%",
-    "uptimeWeek": "95.04%",
-    "uptimeMonth": "94.27%",
-    "uptimeYear": "98.52%",
+    "status": "up",
+    "uptime": "99.32%",
+    "uptimeDay": "74.41%",
+    "uptimeWeek": "92.65%",
+    "uptimeMonth": "93.72%",
+    "uptimeYear": "98.47%",
     "time": 1090,
-    "timeDay": 19085,
-    "timeWeek": 3511,
-    "timeMonth": 2612,
+    "timeDay": 9980,
+    "timeWeek": 3181,
+    "timeMonth": 2561,
     "timeYear": 1192,
     "dailyMinutesDown": {
       "2026-02-01": 25,
@@ -67,7 +67,8 @@
       "2026-12-07": 70,
       "2026-12-11": 665,
       "2026-12-22": 373,
-      "2026-12-23": 127
+      "2026-12-23": 358,
+      "2026-12-24": 10
     }
   },
   {
@@ -85,7 +86,7 @@
     "timeDay": 1583,
     "timeWeek": 1525,
     "timeMonth": 1552,
-    "timeYear": 2244,
+    "timeYear": 2246,
     "dailyMinutesDown": {
       "2025-12-25": 19,
       "2026-01-11": 163,
@@ -119,7 +120,7 @@
     "timeDay": 7160,
     "timeWeek": 5322,
     "timeMonth": 4567,
-    "timeYear": 3820,
+    "timeYear": 3822,
     "dailyMinutesDown": {
       "2026-02-01": 25,
       "2026-02-12": 52,
@@ -176,7 +177,7 @@
     "timeDay": 1632,
     "timeWeek": 1508,
     "timeMonth": 1537,
-    "timeYear": 2266,
+    "timeYear": 2268,
     "dailyMinutesDown": {
       "2025-12-25": 17,
       "2025-12-27": 30,
@@ -210,9 +211,8 @@
     "timeDay": 2167,
     "timeWeek": 3219,
     "timeMonth": 3109,
-    "timeYear": 3632,
+    "timeYear": 3634,
     "dailyMinutesDown": {
-      "2025-12-24": 40,
       "2025-12-25": 16,
       "2026-01-11": 162,
       "2026-01-24": 18,
@@ -242,7 +242,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "paperless",
     "status": "up",
-    "uptime": "88.27%",
+    "uptime": "88.28%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -251,7 +251,7 @@
     "timeDay": 2052,
     "timeWeek": 2347,
     "timeMonth": 2657,
-    "timeYear": 3242,
+    "timeYear": 3247,
     "dailyMinutesDown": {
       "2025-12-27": 28,
       "2026-01-11": 161,
@@ -289,7 +289,7 @@
     "timeDay": 390,
     "timeWeek": 399,
     "timeMonth": 379,
-    "timeYear": 392,
+    "timeYear": 393,
     "dailyMinutesDown": {
       "2026-04-30": 93,
       "2026-05-10": 108
@@ -310,7 +310,7 @@
     "timeDay": 1340,
     "timeWeek": 1402,
     "timeMonth": 1472,
-    "timeYear": 1189,
+    "timeYear": 1190,
     "dailyMinutesDown": {
       "2026-02-01": 25,
       "2026-02-12": 52,
