@@ -4,17 +4,17 @@
     "url": "$AUTH_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "authelia",
-    "status": "down",
-    "uptime": "99.32%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "96.28%",
-    "uptimeMonth": "94.44%",
-    "uptimeYear": "98.47%",
+    "status": "up",
+    "uptime": "99.29%",
+    "uptimeDay": "74.91%",
+    "uptimeWeek": "92.76%",
+    "uptimeMonth": "93.63%",
+    "uptimeYear": "98.40%",
     "time": 1092,
-    "timeDay": 877,
-    "timeWeek": 3167,
-    "timeMonth": 2605,
-    "timeYear": 1192,
+    "timeDay": 902,
+    "timeWeek": 2918,
+    "timeMonth": 2556,
+    "timeYear": 1191,
     "dailyMinutesDown": {
       "2026-02-01": 25,
       "2026-02-10": 41,
@@ -69,7 +69,7 @@
       "2026-12-22": 373,
       "2026-12-23": 358,
       "2026-12-24": 10,
-      "2026-12-29": 7
+      "2026-12-29": 361
     }
   },
   {
@@ -110,16 +110,16 @@
     "url": "$JELLYSEERR_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jellyseerr",
-    "status": "down",
-    "uptime": "99.45%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "94.95%",
-    "uptimeYear": "98.79%",
-    "time": 3623,
-    "timeDay": 4045,
-    "timeWeek": 4837,
-    "timeMonth": 4604,
+    "status": "up",
+    "uptime": "99.42%",
+    "uptimeDay": "75.24%",
+    "uptimeWeek": "96.46%",
+    "uptimeMonth": "94.14%",
+    "uptimeYear": "98.73%",
+    "time": 3624,
+    "timeDay": 3959,
+    "timeWeek": 4717,
+    "timeMonth": 4582,
     "timeYear": 3847,
     "dailyMinutesDown": {
       "2026-02-01": 25,
@@ -160,7 +160,7 @@
       "2026-12-07": 65,
       "2026-12-11": 661,
       "2026-12-22": 234,
-      "2026-12-29": 2
+      "2026-12-29": 357
     }
   },
   {
