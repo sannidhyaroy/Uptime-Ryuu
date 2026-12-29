@@ -4,15 +4,15 @@
     "url": "$AUTH_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "authelia",
-    "status": "up",
+    "status": "down",
     "uptime": "99.32%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.65%",
-    "uptimeMonth": "94.46%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "96.28%",
+    "uptimeMonth": "94.44%",
     "uptimeYear": "98.47%",
     "time": 1092,
     "timeDay": 877,
-    "timeWeek": 2912,
+    "timeWeek": 3167,
     "timeMonth": 2605,
     "timeYear": 1192,
     "dailyMinutesDown": {
@@ -68,7 +68,8 @@
       "2026-12-11": 665,
       "2026-12-22": 373,
       "2026-12-23": 358,
-      "2026-12-24": 10
+      "2026-12-24": 10,
+      "2026-12-29": 7
     }
   },
   {
@@ -109,15 +110,15 @@
     "url": "$JELLYSEERR_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jellyseerr",
-    "status": "up",
+    "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.31%",
-    "uptimeMonth": "94.96%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "94.95%",
     "uptimeYear": "98.79%",
-    "time": 3622,
+    "time": 3623,
     "timeDay": 4045,
-    "timeWeek": 4857,
+    "timeWeek": 4837,
     "timeMonth": 4604,
     "timeYear": 3847,
     "dailyMinutesDown": {
@@ -158,7 +159,8 @@
       "2026-12-08": 474,
       "2026-12-07": 65,
       "2026-12-11": 661,
-      "2026-12-22": 234
+      "2026-12-22": 234,
+      "2026-12-29": 2
     }
   },
   {
@@ -238,7 +240,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "paperless",
     "status": "up",
-    "uptime": "88.35%",
+    "uptime": "88.36%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -298,12 +300,12 @@
     "status": "up",
     "uptime": "99.61%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.31%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "97.72%",
     "uptimeYear": "99.14%",
     "time": 1120,
     "timeDay": 1383,
-    "timeWeek": 1236,
+    "timeWeek": 1196,
     "timeMonth": 1456,
     "timeYear": 1194,
     "dailyMinutesDown": {
